@@ -1,14 +1,15 @@
 const portfolioData = {
   projects: [
-    { title: '拾光 · 一款给家人的相册', type: '产品设计 / 2024', image: 'https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=1200&q=85', alt: '人物肖像' },
-    { title: 'Nook · 让灵感有个家', type: '品牌 + 前端 / 2023', image: 'https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85', alt: '明亮的工作空间' },
-    { title: '慢下来 · 城市声音地图', type: '交互实验 / 2023', image: 'https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=1200&q=85', alt: '城市街道俯瞰' },
-    { title: '小满 · AI 写作伙伴', type: '体验设计 / 2022', image: 'https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=1200&q=85', alt: '复古电脑' }
+    { title: 'UI Design', type: '产品设计 / 2026', image: 'https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=1200&q=85', alt: '人物肖像' },
+    { title: 'GameStart Interface', type: '品牌 + 前端 / 2023', image: 'https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85', alt: '明亮的工作空间' },
+    { title: 'Graphic Design Poster', type: '交互实验 / 2023', image: 'https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=1200&q=85', alt: '城市街道俯瞰' },
+    { title: 'Lotus Memory', type: '体验设计 / 2022', image: 'https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=1200&q=85', alt: '复古电脑' }
   ],
   experience: [
-    ['2022—现在', '独立设计师 / 开发者', '上海'],
-    ['2020—2022', '微光科技 · 产品设计师', '上海'],
-    ['2018—2020', '未然工作室 · 视觉设计师', '杭州']
+    ['2026—现在', '岭南大学 · 艺术科技与商业 · 理学硕士（MSc）在读', '香港'],
+    ['2021—2025', '西南财经大学天府学院 · 数字媒体艺术 · 学士', '成都'],
+    ['2025.09—至今', '四川骋目琅嬛文化传播有限公司 · 研学部设计师（全职）', '阅读'],
+    ['2023.02—2023.08', '在 AI 时代，设计师还要画图吗？', '阅读']
   ],
   journal: [
     ['06.18', '关于“留白”的一些产品实践', '阅读'],
