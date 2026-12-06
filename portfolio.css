@@ -1,0 +1,162 @@
+/* Portfolio cards extend the resume's existing rose palette and grid. */
+.project-link { display: block; height: 100%; }
+.project-link:focus-visible,
+.case-page :where(a, video):focus-visible {
+  outline: 2px solid #97506a;
+  outline-offset: 5px;
+}
+.project-card .project-title { margin: 0; }
+.project-card .project-type { font-size: .82rem; white-space: nowrap; }
+.project-card .project-meta { flex-wrap: wrap; column-gap: 1rem; row-gap: .25rem; }
+.project-summary { margin: .35rem 0 .7rem; color: #6d5761; }
+.project-action {
+  display: inline-block;
+  padding-bottom: 2px;
+  border-bottom: 1px solid;
+  font-size: .875rem;
+  font-weight: 700;
+}
+.project-link:hover .project-action { color: #934963; }
+.project-card .project-cover { isolation: isolate; }
+.project-cover--museum { background: #211b1b; }
+.project-cover--museum img { object-position: center 44%; }
+.project-image-note {
+  position: absolute;
+  left: 1rem;
+  bottom: 1rem;
+  padding: .3rem .65rem;
+  background: var(--paper);
+  font-size: .8rem;
+  font-weight: 700;
+}
+.project-grid .project-card .project-cover--lotus { background: radial-gradient(ellipse at 17% 15%, #f4f9f5, #c7dcd1); }
+.project-cover--lotus img { display: block; object-fit: contain; padding: 5%; }
+.project-cover--poster {
+  background: radial-gradient(ellipse at 55% 30%, #e4ccd1, #b6829a);
+  display: grid;
+  place-items: center;
+}
+.project-cover--poster img {
+  position: absolute;
+  height: 83%;
+  width: auto;
+  object-fit: contain;
+  filter: drop-shadow(9px 16px 14px #4e2a3955);
+}
+.project-cover--props {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr .85fr;
+  align-items: center;
+  gap: 5%;
+  padding: 5% 7%;
+  background: radial-gradient(ellipse at 48% 19%, #e6d0c7, #a88175);
+}
+.project-cover--props img { height: auto; max-height: 95%; object-fit: contain; filter: drop-shadow(5px 9px 8px #39242345); }
+.project-cover--props img:last-child { align-self: end; margin-bottom: 15%; }
+
+/* Project pages share the resume's type, borders, and colors. */
+.case-page { --case-text: #614d55; }
+.case-page .main-nav { align-items: center; }
+.case-main { width: min(1200px, 90vw); margin: auto; }
+.case-header { padding: clamp(2.8rem, 7vw, 6.5rem) 0 2.8rem; }
+.case-header .eyebrow { margin: 0 0 1.05rem; font-size: .8rem; color: var(--case-text); }
+.case-header h1 {
+  max-width: 15em;
+  margin: 0;
+  font-size: clamp(2.5rem, 6.1vw, 5.5rem);
+  line-height: 1.1;
+  letter-spacing: -.045em;
+  overflow-wrap: anywhere;
+}
+.case-header .case-lead { max-width: 42rem; margin: 1.2rem 0 0; font-size: clamp(1rem, 1.5vw, 1.25rem); color: var(--case-text); }
+.case-section { padding: clamp(2.5rem, 5.5vw, 5rem) 0; border-top: 1px solid var(--line); }
+.case-section h2 { margin: 0 0 1.4rem; font-size: clamp(1.75rem, 3.15vw, 3rem); line-height: 1.15; letter-spacing: -.045em; }
+.case-section h3 { margin: 0 0 .55rem; font-size: 1.15rem; }
+.case-section p { margin: .5rem 0 0; color: var(--case-text); line-height: 1.85; }
+.case-section .case-copy { max-width: 48rem; }
+.case-section .case-intro { margin-top: -0.6rem; margin-bottom: 1.3rem; }
+.case-section figure { margin: 0; min-width: 0; }
+.case-section figcaption { margin-top: .6rem; color: var(--case-text); font-size: .88rem; }
+.case-media-img { display: block; width: 100%; height: auto; }
+.case-video {
+  display: block;
+  margin: 0 auto;
+  width: 100%;
+  max-width: 960px;
+  aspect-ratio: 960 / 544;
+  background: #141114;
+}
+.case-video + figcaption { margin: .65rem auto 0; max-width: 960px; }
+.case-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.4rem; }
+.case-grid--three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.case-grid--four { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.case-space-above { margin-top: 2rem; }
+.case-picture {
+  display: grid;
+  place-items: center;
+  padding: 1.15rem;
+  min-height: 100%;
+  background: #efe0e5;
+}
+.case-grid > figure { display: flex; flex-direction: column; }
+.case-grid .case-picture { min-height: auto; flex: 1; }
+.case-picture:hover { background-color: #e8d4dc; }
+.case-picture .case-media-img { max-height: 420px; object-fit: contain; }
+.case-picture--mobile .case-media-img { height: 320px; max-width: 100%; object-fit: contain; object-position: center top; }
+.case-picture--lotus { background-color: #dce9e3; }
+.case-picture--prop { background-color: #e3d4cc; }
+.case-picture--prop .case-media-img { height: 225px; }
+.case-picture--detail .case-media-img { height: min(235px, 41vw); }
+.case-poster {
+  background: radial-gradient(ellipse at 54% 37%, #f0dce1, #b9899f);
+  padding: clamp(1.4rem, 4vw, 3.4rem);
+}
+.case-poster .case-media-img { width: auto; max-width: 100%; max-height: 700px; filter: drop-shadow(12px 18px 13px #432c3b50); }
+.case-process {
+  margin: 1.45rem 0 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.25rem;
+}
+.case-process li { border-top: 1px solid var(--coral); padding-top: 1rem; }
+.case-swatches { display: flex; flex-wrap: wrap; gap: .65rem; margin-top: 1.65rem; }
+.case-swatch {
+  display: inline-flex;
+  align-items: center;
+  gap: .45rem;
+  font-size: .875rem;
+  color: var(--case-text);
+}
+.case-swatch i { width: 1rem; height: 1rem; border: 1px solid var(--line); background: var(--swatch); }
+.case-footer {
+  min-height: 5.5rem;
+  padding: 1.5rem 5vw;
+  border-top: 1px solid var(--line);
+  display: flex;
+  justify-content: space-between;
+  gap: .75rem 1.5rem;
+  flex-wrap: wrap;
+  align-items: center;
+  background: #efdee4;
+  font-size: .9rem;
+}
+.case-footer a { text-decoration: underline; text-underline-offset: 4px; }
+@media (max-width: 760px) {
+  .case-main { width: auto; margin: 0 20px; }
+  .case-grid--three, .case-grid--four { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .case-process { grid-template-columns: 1fr; gap: .85rem; }
+  .case-picture--mobile .case-media-img { height: min(295px, 66vw); }
+  .case-picture--prop .case-media-img { height: min(200px, 43vw); }
+}
+@media (max-width: 520px) {
+  .case-grid--stack { grid-template-columns: 1fr; }
+  .case-grid { gap: .85rem; }
+  .case-picture { padding: .75rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .project-card.reveal { animation: none; }
+  .project-card .project-image img { transition: none; }
+}

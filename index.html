@@ -9,6 +9,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="portfolio.css" />
   </head>
   <body>
     <header class="site-header">
@@ -45,10 +46,65 @@
 
       <section id="work" class="section work-section">
         <div class="section-heading">
-          <div><p class="eyebrow">01 / 精选项目</p><h2>一些我认真做过的事。</h2></div>
-          <p class="section-description">从 0 到 1 的产品、被重新想象的体验，以及那些让我忍不住动手的实验。</p>
+          <h2>精选作品</h2>
         </div>
-        <div id="project-grid" class="project-grid"></div>
+        <div id="project-grid" class="project-grid">
+          <article class="project-card reveal">
+            <a class="project-link" href="sanxingdui.html">
+              <div class="project-image project-cover project-cover--museum">
+                <img src="assets/museum-cover.webp" alt="展柜中的三星堆金面青铜人头像" width="1360" height="903" />
+                <span class="project-image-note">原型演示 · 2 分 57 秒</span>
+              </div>
+              <div class="project-meta">
+                <h3 class="project-title">三星堆博物馆 App</h3>
+                <span class="project-type">文化导览 / 交互设计</span>
+              </div>
+              <p class="project-summary">原型包含藏品浏览、展览预约和到馆路线查询。</p>
+              <span class="project-action">浏览作品</span>
+            </a>
+          </article>
+          <article class="project-card reveal">
+            <a class="project-link" href="lotus-memory.html">
+              <div class="project-image project-cover project-cover--lotus">
+                <img src="assets/lotus-cover.webp" alt="澳门非遗 App 的地图、打卡及内容界面" width="1330" height="782" />
+              </div>
+              <div class="project-meta">
+                <h3 class="project-title">Lotus Memory</h3>
+                <span class="project-type">澳门非遗 / 体验设计</span>
+              </div>
+              <p class="project-summary">澳门非遗浏览、到访打卡与足迹地图的界面设计。</p>
+              <span class="project-action">浏览作品</span>
+            </a>
+          </article>
+          <article class="project-card reveal">
+            <a class="project-link" href="peking-man.html">
+              <div class="project-image project-cover project-cover--poster">
+                <img src="assets/peking-poster.webp" alt="以黑白屋瓦与朱红题字构成的《北京人》海报" width="714" height="996" />
+              </div>
+              <div class="project-meta">
+                <h3 class="project-title">《北京人》戏剧海报</h3>
+                <span class="project-type">舞台文化 / 平面设计</span>
+              </div>
+              <p class="project-summary">为曹禺话剧《北京人》创作的竖版海报。</p>
+              <span class="project-action">浏览作品</span>
+            </a>
+          </article>
+          <article class="project-card reveal">
+            <a class="project-link" href="tea-horse-road.html">
+              <div class="project-image project-cover project-cover--props" aria-label="《茶马古道》的衣袍、头盔和靴子模型" role="img">
+                <img src="assets/tea-robe.webp" alt="" width="482" height="696" />
+                <img src="assets/tea-helmet.webp" alt="" width="679" height="750" />
+                <img src="assets/tea-boot.webp" alt="" width="439" height="506" />
+              </div>
+              <div class="project-meta">
+                <h3 class="project-title">《茶马古道》动画道具</h3>
+                <span class="project-type">历史题材 / 三维制作</span>
+              </div>
+              <p class="project-summary">在动画项目中负责通用道具制作，展示五件成品。</p>
+              <span class="project-action">浏览作品</span>
+            </a>
+          </article>
+        </div>
       </section>
 
       <section id="about" class="section about-section">
